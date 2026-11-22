@@ -14,10 +14,22 @@ export const NAV_LINKS = [
   { to: '/ejemplos', labelKey: 'nav.links.ejemplos' },
   { to: '/mitos', labelKey: 'nav.links.mitos' },
   { to: '/quiz', labelKey: 'nav.links.quiz' },
+  { to: '/tipos-de-inferencia', labelKey: 'nav.links.tipos' },
   { to: '/fomo', labelKey: 'fomo.nav.label' },
 ] as const;
 
-const LINK_ROTATIONS = [-1.5, 1, -1, 1.5, -0.5, 1, 1.5];
+/**
+ * Desktop-bar visibility by breakpoint: 6 links from lg, /tipos-de-inferencia
+ * joins at xl (1280px), /fomo only at 2xl (1536px). Below lg everything lives
+ * in the mobile overlay, so all 8 links appear there.
+ */
+export function linkHiddenClass(to: string): string | undefined {
+  if (to === '/tipos-de-inferencia') return 'hidden xl:block';
+  if (to === '/fomo') return 'hidden 2xl:block';
+  return undefined;
+}
+
+const LINK_ROTATIONS = [-1.5, 1, -1, 1.5, -0.5, 1, 1.5, -1];
 
 const LANGUAGES: Language[] = ['es', 'en'];
 
@@ -70,8 +82,7 @@ export default function Navbar() {
 
           <ul className="hidden items-center gap-5 lg:flex">
             {NAV_LINKS.map(({ to, labelKey }) => (
-              /* the seventh link only fits the desktop bar from 1280px up */
-              <li key={to} className={to === '/fomo' ? 'hidden xl:block' : undefined}>
+              <li key={to} className={linkHiddenClass(to)}>
                 <NavLink
                   to={to}
                   end={to === '/'}

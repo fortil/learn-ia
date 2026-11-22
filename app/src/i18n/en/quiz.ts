@@ -6,7 +6,7 @@ export default {
     titleHighlight: 'journey',
     titleAfter: '?',
     subtitle:
-      '5 questions, 30 seconds each at most (no real timer, relax). At the end: your AI Explorer badge.',
+      '6 questions, 30 seconds each at most (no real timer, relax). At the end: your AI Explorer badge.',
     cta: "Let's go!",
     mascotAlt: 'Preguntín celebrating with confetti',
   },
@@ -87,6 +87,15 @@ export default {
       o4: 'A camera trick',
       why: 'Same 5-stop journey: input (your face) → measurements → comparison → prediction → it opens.',
       refLabel: 'Examples',
+    },
+    q6: {
+      question: 'A doctor sees your symptoms and proposes the most likely cause. What type of inference is that?',
+      o1: 'Deductive: the conclusion is certain',
+      o2: 'Inductive: it generalizes from many similar cases',
+      o3: 'Abductive: it leaps to the best explanation available',
+      o4: 'None: doctors do not infer',
+      why: 'It starts from incomplete data and bets on the most plausible explanation: it can fail elegantly.',
+      refLabel: 'The 3 types',
     },
   },
 };

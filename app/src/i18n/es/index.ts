@@ -8,6 +8,7 @@ import ejemplos from './ejemplos';
 import mitos from './mitos';
 import quiz from './quiz';
 import fomo from './fomo';
+import tipos from './tipos';
 
 /**
  * Spanish dictionary (source of truth). One module per namespace;
@@ -24,4 +25,5 @@ export default {
   mitos,
   quiz,
   fomo,
+  tipos,
 };

@@ -26,6 +26,7 @@ const QUESTION_META: ReadonlyArray<{
   { id: 3, color: 'lilac', correct: 2, refTo: '/mapa' },
   { id: 4, color: 'teal', correct: 1, refTo: '/entrenamiento-vs-inferencia' },
   { id: 5, color: 'pink', correct: 2, refTo: '/ejemplos' },
+  { id: 6, color: 'coral', correct: 2, refTo: '/tipos-de-inferencia' },
 ];
 
 export const TOTAL_QUESTIONS = QUESTION_META.length;

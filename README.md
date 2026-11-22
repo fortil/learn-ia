@@ -88,13 +88,14 @@ deploy sale de un tag.
    ```bash
    cd app && npm ci && npm run build
    node scripts/check-fomo.mjs          # presupuestos y paridad i18n
+   node scripts/check-tipos.mjs         # presupuestos y paridad i18n de /tipos-de-inferencia
    node scripts/check-fomo.mjs --media  # solo cuando haya mp4 publicados
    node scripts/oss-sim.mjs dist        # en otra pestaña; probar rutas abajo
    ```
 
    Contra el oss-sim (puerto 4174): `/`, `/mapa`, `/entrenamiento-vs-inferencia`,
-   `/ejemplos`, `/mitos`, `/quiz`, `/fomo`, `/fomo/` y `/fomo?lang=en` deben
-   responder 200 `text/html`.
+   `/ejemplos`, `/mitos`, `/quiz`, `/tipos-de-inferencia`, `/fomo`, `/fomo/` y
+   `/fomo?lang=en` deben responder 200 `text/html`.
 4. **Subida (consola de OSS):** primero las carpetas `assets/` y `media/`;
    `index.html` al final, con `Cache-Control: no-cache`. No se borra el
    JavaScript viejo: sin cabeceras de caché, algún navegador puede conservar
@@ -103,7 +104,7 @@ deploy sale de un tag.
 
    ```bash
    H=https://learn-ia.williampenagos.com
-   for p in / /mapa /mitos /quiz /fomo /fomo/ "/fomo?lang=en"; do
+   for p in / /mapa /mitos /quiz /tipos-de-inferencia /fomo /fomo/ "/fomo?lang=en"; do
      curl -sS -o /dev/null -w "$p %{http_code} %{content_type}\n" "$H$p"
    done
    curl -sS -o /dev/null -w "%{http_code} %{content_type}\n" \

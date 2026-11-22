@@ -6,7 +6,7 @@ export default {
     titleHighlight: 'viaje',
     titleAfter: '?',
     subtitle:
-      '5 preguntas, 30 segundos cada una como máximo (sin cronómetro real, tranquilo). Al final: tu insignia de Explorador de la IA.',
+      '6 preguntas, 30 segundos cada una como máximo (sin cronómetro real, tranquilo). Al final: tu insignia de Explorador de la IA.',
     cta: '¡Empezar!',
     mascotAlt: 'Preguntín celebrando con confeti',
   },
@@ -87,6 +87,15 @@ export default {
       o4: 'Un truco de la cámara',
       why: 'Mismo viaje de 5 paradas: entrada (tu cara) → medidas → comparación → predicción → se abre.',
       refLabel: 'Ejemplos',
+    },
+    q6: {
+      question: 'El médico ve tus síntomas y propone la causa más probable. ¿Qué tipo de inferencia usa?',
+      o1: 'Deductiva: la conclusión es segura',
+      o2: 'Inductiva: generaliza de muchos casos parecidos',
+      o3: 'Abductiva: salta a la mejor explicación disponible',
+      o4: 'Ninguna: los médicos no inferen',
+      why: 'Parte de datos incompletos y apuesta por la explicación más plausible: puede fallar con elegancia.',
+      refLabel: 'Los 3 tipos',
     },
   },
 };

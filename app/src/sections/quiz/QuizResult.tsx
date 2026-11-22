@@ -10,7 +10,7 @@ import type { QuizQuestion } from './quizData';
 
 function titleFor(score: number, total: number, t: (key: string) => string): string {
   if (score === total) return t('quiz.result.titlePerfect');
-  if (score >= 3) return t('quiz.result.titleGood');
+  if (score >= Math.ceil(total * 0.6)) return t('quiz.result.titleGood');
   return t('quiz.result.titleLow');
 }
 

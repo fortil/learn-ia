@@ -7,6 +7,7 @@ export default {
     ejemplos: 'Ejemplos',
     mitos: 'Mitos',
     quiz: 'Quiz',
+    tipos: 'Inferencias',
   },
   cta: 'Empezar el viaje',
   openMenu: 'Abrir menú',
